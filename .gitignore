@@ -1,0 +1,4 @@
+# The original installer is tracked as split zip volumes (powertoys-setup.z01, .z02, .zip)
+# Do not commit the raw 284 MB binary — it exceeds GitHub's 100 MB per-file limit.
+*.exe
+/tmp/
